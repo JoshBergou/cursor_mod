@@ -1,0 +1,11 @@
+{
+  "name": "cursor-and-effects",
+  "version": "1.0.0",
+  "author": "JoshBergou",
+  "description": "Un seul mod pour tout habiller : curseur haute résolution, chiffres de dégâts Baloo 2 avec textes Miss/Guard/Crit, effet de critique (darkbreath), icônes de statut (étourdi, sommeil), gel, arrêt, et émotions — le tout en sprites BGRA32. Portage Ragnarok Online par eleriaqueen.",
+  "kind": "skin",
+  "requires": {
+    "app": ">=1.4.0",
+    "era": "any"
+  }
+}
